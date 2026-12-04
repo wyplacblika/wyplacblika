@@ -14,4 +14,6 @@
 
 <a href="https://bliczek.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="moj biolink"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wyplacblika?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="wszystkie repo"></picture></a>
 
+<a href="https://metawka.github.io/expressive-profile/?from=wyplacblika"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
 </div>
