@@ -3,7 +3,7 @@
   "login": "wyplacblika",
   "seed": "#B36CFF",
   "seedFromAvatar": false,
-  "scheme": "vibrant",
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -25,7 +25,7 @@
     "name": "wyplacblika",
     "subtitle": "robie jakies randomowe rzeczy z ai",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
@@ -88,7 +88,7 @@
   "stats": {
     "title": "aktywnosc moja na githubie",
     "stars": "zdobyte gwiazdki",
-    "contributions": "commity w tym roku",
+    "contributions": "wklady w tym roku",
     "repos": "publiczne repo",
     "followers": "followy",
     "calendar": "ostatnie 20 dni",
