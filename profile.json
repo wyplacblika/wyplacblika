@@ -17,55 +17,57 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "stack"
+  ],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "siemka tu",
     "name": "wyplacblika",
-    "subtitle": "I make random things with ai.",
+    "subtitle": "robie jakies randomowe rzeczy z ai",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "polska"
       },
       {
         "icon": "code",
-        "label": "Vibecode"
+        "label": "vibecodowanie"
       }
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "cos o mnie",
     "items": [
       {
         "icon": "person",
-        "label": "Vibecoder"
+        "label": "vibecoduje"
       },
       {
         "icon": "design_services",
-        "label": "Figma"
+        "label": "designuje w figmie"
       }
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "co umiem",
     "groups": [
       {
-        "title": "Main",
+        "title": "",
         "items": [
           {
             "icon": "brand:googlegemini",
-            "label": "Vibecode"
+            "label": "vibecoding"
           }
         ]
       },
       {
-        "title": "Tools",
+        "title": "",
         "items": [
           {
             "icon": "brand:figma",
-            "label": "Figma"
+            "label": "design w figmie"
           }
         ]
       }
@@ -84,26 +86,26 @@
     "fork": "Fork"
   },
   "stats": {
-    "title": "GitHub activity",
-    "stars": "Stars earned",
-    "contributions": "Contributions this year",
-    "repos": "Public repos",
-    "followers": "Followers",
-    "calendar": "Last 10 days",
-    "weekdays": "MTWTFSS",
-    "languages": "Languages across my repositories",
-    "showLanguages": true
+    "title": "aktywnosc moja na githubie",
+    "stars": "zdobyte gwiazdki",
+    "contributions": "wklady w tym roku",
+    "repos": "publiczne repo",
+    "followers": "followy",
+    "calendar": "ostatnie 20 dni",
+    "weekdays": "PWŚCPSN",
+    "languages": "",
+    "showLanguages": false
   },
   "streak": {
-    "title": "Streak",
-    "current": "Current streak",
-    "longest": "Longest this year",
-    "days": "days"
+    "title": "passa (jak na tiktoku)",
+    "current": "dzisiejszy streak",
+    "longest": "najdluzszy w tym roku",
+    "days": "dni"
   },
   "socials": {
     "items": [
       {
-        "icon": "person",
+        "icon": "rocket_launch",
         "url": "https://bliczek.xyz"
       },
       {
@@ -111,21 +113,22 @@
         "url": "https://github.com/wyplacblika"
       }
     ],
-    "variant": "chip",
-    "fill": "tonal",
-    "card": true
+    "variant": "icon",
+    "fill": "filled",
+    "card": true,
+    "shape": "cookie12"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "Own biolink",
+        "label": "moj biolink",
         "url": "https://bliczek.xyz",
         "style": "filled"
       },
       {
         "icon": "book_2",
-        "label": "All repositories",
+        "label": "wszystkie repo",
         "url": "",
         "style": "tonal"
       }
