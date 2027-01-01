@@ -1,5 +1,5 @@
 {
- "key": "35b5410a",
+ "key": "ca4090e",
  "stars": 0,
  "contributions": 9,
  "repos": 1,
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
